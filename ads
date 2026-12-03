@@ -12,3 +12,4 @@
 /pagead/1p-user-list/*$image
 ||doubleclick.net^
 ||googleads.*/pagead/1p-user-list/*$image
+||google.*/pagead/lvz?
