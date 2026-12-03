@@ -5,3 +5,5 @@
 ||adservice.google.com.vn^
 ||google.*/pagead/lvz?
 ||g.doubleclick.net^
+||googleads.g.doubleclick.net/pagead/id
+||googleads.*/pagead/id
