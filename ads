@@ -8,3 +8,7 @@
 ||googleads.g.doubleclick.net/pagead/id
 ||googleads.*/pagead/id
 ||google.com/pagead/1p-user-list/
+||*/pagead/1p-user-list/*$image
+/pagead/1p-user-list/*$image
+||doubleclick.net^
+||googleads.*/pagead/1p-user-list/*$image
