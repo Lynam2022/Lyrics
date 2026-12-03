@@ -7,3 +7,4 @@
 ||g.doubleclick.net^
 ||googleads.g.doubleclick.net/pagead/id
 ||googleads.*/pagead/id
+||google.com/pagead/1p-user-list/
